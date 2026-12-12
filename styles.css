@@ -793,6 +793,108 @@ p {
   color: var(--text-muted);
 }
 
+.inline-gold-link {
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.inline-gold-link:hover {
+  color: var(--text-primary);
+}
+
+/* Complimentary Digital Business Visiting Card (RSR Lite Exclusive) */
+.visiting-card {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  position: relative;
+}
+
+.visiting-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 2px;
+  background-color: var(--gold);
+}
+
+.visiting-card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.visiting-lead {
+  margin-top: 14px;
+  font-size: 1.02rem;
+  line-height: 1.68;
+  max-width: 760px;
+}
+
+.visiting-lead strong,
+.visiting-terms-box .dot-list strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.visiting-highlight {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 14px 20px;
+  border-radius: var(--radius-sm);
+  background-color: var(--gold-soft);
+  border: 1px solid var(--gold-border);
+}
+
+.visiting-highlight strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--gold-light);
+  font-weight: 600;
+}
+
+.visiting-highlight span {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  margin-top: 3px;
+}
+
+.visiting-card-grid {
+  margin-top: 28px;
+  padding-top: 26px;
+  border-top: 1px solid var(--border-subtle);
+  display: grid;
+  gap: 28px;
+  align-items: start;
+}
+
+.visiting-terms-box {
+  background-color: var(--bg-inset);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 22px 20px;
+}
+
+.visiting-terms-box .detail-heading {
+  margin-bottom: 14px;
+}
+
+.visiting-card-footer {
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
 /* Section D: Pro Campaigns */
 .pro-grid {
   display: grid;
@@ -1274,6 +1376,22 @@ a.contact-value:hover {
   .pro-grid {
     grid-template-columns: 1.1fr 0.9fr;
     gap: 48px;
+  }
+  .visiting-card {
+    padding: 38px 40px;
+  }
+  .visiting-card::before {
+    left: 40px;
+    right: 40px;
+  }
+  .visiting-card-grid {
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: 40px;
+  }
+  .visiting-card-footer {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
   }
   .review-card {
     padding: 38px 40px;

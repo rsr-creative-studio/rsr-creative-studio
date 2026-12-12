@@ -113,6 +113,15 @@
           "The online RSR Lite application form is being finalised. Please contact us via WhatsApp (+91 98159 63771) or email (thersrstudio@gmail.com) to apply."
       },
       {
+        el: document.getElementById("visiting-card-lite-btn"),
+        note: document.getElementById("visiting-card-lite-status"),
+        url: config.liteApplicationFormUrl,
+        activeMessage:
+          "Opens the official RSR Lite application form in a new tab. Submitting an application is an enquiry and does not confirm an order or create an automatic subscription.",
+        disabledClickMessage:
+          "The online RSR Lite application form is being finalised. Please contact us via WhatsApp (+91 98159 63771) or email (thersrstudio@gmail.com) to apply."
+      },
+      {
         el: document.getElementById("pro-apply-btn"),
         note: document.getElementById("pro-apply-status"),
         url: config.proCampaignEnquiryFormUrl,
